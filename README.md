@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hamza Shaikh</h1>
-  <p><strong>Aspiring Data Analyst | Data Engineering | Python & BI</strong></p>
+  <p><strong>Aspiring GenAI Developer & Data Engineer | Python · FastAPI · SQL · DuckDB · Power BI</strong></p>
   <p>📍 Mumbai, India</p>
 
   <p>
@@ -20,10 +20,11 @@
 
 ### 👋 About Me
 
-BSc IT student at VSIT, Mumbai, targeting **Data Analyst, BI Analyst, Junior Data Engineer and Analytics Engineer** roles, with a path into **Data Science**. I build end-to-end data projects: ETL pipelines, SQL analytics, star-schema modeling, APIs and Power BI dashboards.
+Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`) building end-to-end data pipelines, FastAPI analytics services, and BI systems — currently expanding into **GenAI engineering** with **LangChain, LangGraph, and RAG**.
 
-* 🎯 **Target roles:** Data Analyst, BI Analyst, Junior Data Engineer, Analytics Engineer
-* 📚 **Learning:** statistics, hypothesis testing, scikit-learn (CampusX Data Science Mentorship)
+* 🎯 **Target Roles:** GenAI Developer (Entry-Level / Intern), Data Engineer, Analytics Engineer, Data / BI Analyst
+* 🤖 **Currently Learning:** LangChain, LangGraph, and Retrieval-Augmented Generation (RAG) on top of FastAPI backends
+* ⚙️ **Engineering Approach:** Modular Python packaging, SQL data modeling, automated `pytest` suites, type checking (`mypy`), linting (`flake8`), and Docker CI/CD
 
 ---
 
@@ -31,91 +32,61 @@ BSc IT student at VSIT, Mumbai, targeting **Data Analyst, BI Analyst, Junior Dat
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Analytics & BI** | SQL (MySQL, DuckDB), Power BI (DAX, Power Query), star-schema modeling, EDA |
-| **Data Engineering** | ETL pipelines, DuckDB, Apache Parquet, MySQL, SQLite, SQLAlchemy, Bronze/Silver data layers, data quality validation |
-| **Python** | Pandas, NumPy, Matplotlib, Seaborn, Plotly, Pydantic, pytest |
-| **APIs & Collection** | FastAPI, REST API design, ASGI middleware, Selenium, BeautifulSoup, Regex |
-| **Tools** | Git, GitHub, GitHub Actions, Docker, Streamlit, Jupyter, Marimo, Uvicorn, uv, Linux/Bash |
+| **GenAI (Learning)** | LangChain, LangGraph, RAG (Retrieval-Augmented Generation), Prompt Engineering |
+| **APIs & Backend** | FastAPI, Django 5.2, Pydantic v2, Uvicorn, ASGI Middleware, REST APIs |
+| **Data & Analytics** | Python (Pandas, NumPy, PyArrow, Scikit-learn), SQL (MySQL, DuckDB, PostgreSQL), Star Schema Modeling, ETL, Power BI (DAX, Power Query) |
+| **Quality & DevOps** | pytest, mypy, flake8, Docker, GitHub Actions CI/CD, Git, uv, Render |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 1. 🏏 [CricPulse Engine – High-Performance IPL Analytics API](https://github.com/ShaikhHamza104/CricPulse-Engine)
-
-🌐 **Live API & Interactive Docs:** [cricpulse-engine.onrender.com/docs](https://cricpulse-engine.onrender.com/docs)
+#### 1. 🏏 CricPulse — IPL Analytics Engine & Developer Portal
+🔗 **Repos:** [CricPulse-Engine](https://github.com/ShaikhHamza104/CricPulse-Engine) · [CricPulse-Portal](https://github.com/ShaikhHamza104/CricPulse-Portal) | 🌐 **Live:** [Portal](https://cricpulse-portal.onrender.com) · [Swagger API Docs](https://cricpulse-engine.onrender.com/docs)
 
 ```text
-Cricsheet Data ➔ ETL ➔ DuckDB Bronze (raw) ➔ Silver (cleaned) + Parquet ➔ FastAPI Endpoints ➔ Docker + CI/CD
+Cricsheet JSON (1,243 Matches) ➔ DuckDB/Parquet ETL ➔ FastAPI Engine ◀── X-Internal-Secret ──▶ Django 5.2 + PostgreSQL 18 Portal
 ```
 
-* Architected a **columnar OLAP analytical engine in DuckDB** with an automated Python ETL pipeline processing **1,243 matches (295,000+ deliveries)** into raw (Bronze) and cleaned (Silver) tables backed by Parquet.
-* Designed a **5-stage data quality gate**: resolved 51 missing venue/city records, harmonized franchise rebrandings, and validated 14,705 dismissals with 0 nulls.
-* Built **9 REST endpoints** with FastAPI + Pydantic v2 and **sub-30ms** analytical aggregations: player career profiles, head-to-head rivalries and season leaderboards.
-* Added ASGI middleware under a 512MB RAM limit: sliding-window rate limiting (60 req/min), OWASP security headers, request ID tracing and latency profiling, covered by **92 automated tests**.
-* Containerized with **multi-stage Docker** and deployed to production with automated **GitHub Actions CI/CD**.
-
-**Skills Used:**
-
-* Python 3.13, FastAPI, Pydantic v2, Uvicorn, REST API design
-* DuckDB, Apache Parquet, ETL, Bronze/Silver data layers, data quality validation
-* ASGI middleware, rate limiting, OWASP security, pytest
-* Docker (multi-stage), GitHub Actions CI/CD, Git/GitHub
-
----
+* **Data Plane (`CricPulse-Engine`):** Built from scratch using **FastAPI + DuckDB + Parquet** over **1,243 IPL matches (295,732 deliveries)** with `<30ms` aggregations, OWASP headers, sliding-window rate limiting, **110 passing `pytest` tests**, **0 Flake8**, and **0 Mypy errors**.
+* **Control Plane (`CricPulse-Portal`):** **Django 5.2 + PostgreSQL 18** developer portal with cryptographic SHA-256 API keys (`cric_live_...`), SSRF-hardened API workbench, and **61 passing `pytest` tests** (**171 total tests** across both services).
 
 #### 2. 📊 [Brazilian E-Commerce Analytics (Olist)](https://github.com/ShaikhHamza104/brazilian-ecommerce-analytics)
+🔗 **Code & Docs:** [GitHub](https://github.com/ShaikhHamza104/brazilian-ecommerce-analytics) | 📊 **Full 4-Page `.pbix` Dashboard:** [Google Drive](https://drive.google.com/drive/folders/1iOYZ7cEFiwEuk6G9I05ev7sRdD0DBiFi?usp=sharing)
 
 ```text
-9 Relational CSVs ➔ Python Cleaning ➔ MySQL (3NF) ➔ Star Schema (Parquet) ➔ 4-Page Power BI Report
+9 Relational CSVs ➔ MySQL 8.0 (3NF) ➔ Python / PyArrow Star Schema (7 Parquet Tables) ➔ Power BI + Analytical SQL
 ```
 
-* Modeled 9 raw CSVs (about 100K orders) into a 3NF MySQL database, then a **7-table star schema** (5 dimensions, 2 facts) in Parquet feeding a 4-page Power BI report.
-* Wrote analytical SQL with CTEs and window functions (LAG, ROW_NUMBER, SUM OVER) for MoM growth, cohort retention, Pareto analysis and delivery performance.
-* **Findings:** late deliveries cut average review scores from 4.29 to 1.70; the top 17.65% of sellers generate about 80% of revenue; repeat buyers spend 91.3% more over their lifetime.
-* Separated `customer_id` from `customer_unique_id` to recover 3,217 repeat purchases; wrote 19 pytest tests for the cleaning package.
+* Audited domain edge cases rather than blindly dropping rows: separated `customer_unique_id` from `customer_id` (`2,888` repeat buyers recovered) and preserved `2,957` non-delivered operational orders.
+* Built 3 MySQL views and 5 CTE/window-function analytics scripts (`LAG`, `ROW_NUMBER`, `SUM OVER`), finding on-time orders average **4.29/5.0** vs **1.70/5.0** when delayed 8+ days, `~17.7%` of merchants generate `~80%` of revenue, and M+1 retention stays below `0.71%`.
+* Backed by an installable Python package, **12 unit tests + 13 DB smoke tests (`25` total)**, `flake8`, and GitHub Actions CI.
 
-**Skills Used:**
+#### 3. 🌾 [Agribusiness ML Pipeline](https://github.com/ShaikhHamza104/agribusiness-ml-internship)
+* Four-week end-to-end ML pipeline analyzing global crop-yield drivers across FAO & World Bank data with modular preprocessing, visualization, automated `.docx` reporting, `pytest`, `mypy`, and `flake8`.
 
-* SQL (MySQL; CTEs, window functions, views), star-schema modeling
-* Python, Pandas, PyArrow, pytest
-* Power BI, DAX, Power Query, EDA
+#### 4. ⚡ [Zippy — Quick-Commerce Grocery Platform](https://github.com/ShaikhHamza104/Zippy)
+* **React 18 + Node.js 24 + Dual-Database (MySQL 8.4 via Prisma + MongoDB 8.0 via Mongoose)** platform featuring atomic stock reservation, **233 automated tests + 8 Playwright E2E tests**, multi-stage Docker, and GitHub Actions CI/CD.
 
----
-
-#### 3. 📱 [SmartPulse – Mobile Phone Data Intelligence Platform](https://github.com/ShaikhHamza104/SmartPulse)
-
-```text
-Smartprix Listings ➔ Selenium Scraping ➔ Cleaning Module ➔ Analytics ➔ Docker Image
-```
-
-* Built a scraping and analytics pipeline collecting **500+ smartphone listings** from Smartprix, with retry logic and automatic pagination.
-* Wrote a cleaning module to standardize prices and specs and remove duplicates.
-* Containerized the app with Docker and published the image to Docker Hub.
-
-**Skills Used:**
-
-* Python, Selenium, BeautifulSoup, Pandas
-* Plotly, data cleaning, web scraping
-* Docker, Docker Hub
+#### 5. 📱 [SmartPulse — Mobile Phone Data Intelligence](https://github.com/ShaikhHamza104/SmartPulse)
+* Selenium/BeautifulSoup scraping (`500+` smartphone listings), KNN-imputed preprocessing, trained ML price predictor served via Flask & Docker (`104hamza/smartpulse:v1`).
 
 ---
 
 ### 💼 Experience
 
-**Software Engineering Intern** | TechStalwarts Software Development LLP | *June 2023 – July 2023*
+**Software Engineer Intern** | *Techstalwarts Software Development LLP* | *Jun 2023 – Jul 2023*
 
-* Built Python data ingestion components for backend data workflows.
-* Improved FastAPI endpoints used to serve data.
-* Added ETL validation checks to catch bad records before loading.
+* Built modular Python data ingestion components to streamline backend data workflows.
+* Assisted in developing and optimizing FastAPI / REST endpoints to improve data retrieval efficiency and schema consistency.
+* Added ETL validation checks and reusable transformation scripts to catch bad records before loading.
 
 ---
 
 ### 🎓 Education
 
-* **BSc Information Technology**, Vidyalankar School of Information Technology (VSIT), Mumbai | Currently pursuing | SGPA: 8.6
-* **Diploma in AIARKP**
-* **Certification:** Data Science Mentorship Program, CampusX (in progress)
+* **B.Sc. in Information Technology** — *Vidyalankar School of Information Technology (VSIT), Mumbai* (`Jun 2026 – Apr 2027` · `SGPA: 8.6`)
+* **Diploma in Computer Science** — *Anjuman-I-Islam's Abdul Razzak Kalsekar Polytechnic (AIARKP), Panvel* (`Jul 2021 – Jul 2024` · `First Class`)
 
 ---
 
