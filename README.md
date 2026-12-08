@@ -4,6 +4,9 @@
   <p>📍 Mumbai, India</p>
 
   <p>
+    <a href="https://shaikhhamza104.github.io">
+      <img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=githubpages&logoColor=082026" alt="Portfolio" />
+    </a>
     <a href="https://www.linkedin.com/in/hamza-shaikh-data/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -92,6 +95,7 @@ Cricsheet JSON (1,243 Matches) ➔ DuckDB/Parquet ETL ➔ FastAPI Engine ◀─�
 
 ### 📬 Connect
 
+* **Portfolio:** [shaikhhamza104.github.io](https://shaikhhamza104.github.io)
 * **Email:** [kmohdhamza10@gmail.com](mailto:kmohdhamza10@gmail.com)
 * **LinkedIn:** [linkedin.com/in/hamza-shaikh-data](https://www.linkedin.com/in/hamza-shaikh-data/)
 * **GitHub:** [github.com/ShaikhHamza104](https://github.com/ShaikhHamza104)
