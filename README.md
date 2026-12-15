@@ -1,10 +1,10 @@
 <div align="center">
   <h1>Hamza Shaikh</h1>
-  <p><strong>Aspiring GenAI Developer & Data Engineer | Python · FastAPI · SQL · DuckDB · Power BI</strong></p>
-  <p>📍 Mumbai, India</p>
+  <p><strong>GenAI Developer & Python Data Engineer | FastMCP (MCP) · LangChain · OpenRouter · Ollama · FastAPI · DuckDB</strong></p>
+  <p>📍 Mumbai, Maharashtra, India · Learning <strong>LangGraph</strong> & <strong>Advanced RAG</strong></p>
 
   <p>
-    <a href="https://shaikhhamza104.github.io">
+    <a href="https://shaikhhamza104.github.io/">
       <img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=githubpages&logoColor=082026" alt="Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/hamza-shaikh-data/">
@@ -23,11 +23,12 @@
 
 ### 👋 About Me
 
-Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`) building end-to-end data pipelines, FastAPI analytics services, and BI systems — currently expanding into **GenAI engineering** with **LangChain, LangGraph, and RAG**.
+GenAI Developer & Python Data Engineer focused on building **production LLM tool-calling backends**, **Model Context Protocol (MCP)** integrations, and **LangChain** workflows using open-source LLMs (**OpenRouter API**, **Ollama**, **LangChain Open-Source LLMs**), backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**. Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`).
 
-* 🎯 **Target Roles:** GenAI Developer (Entry-Level / Intern), Data Engineer, Analytics Engineer, Data / BI Analyst
-* 🤖 **Currently Learning:** LangChain, LangGraph, and Retrieval-Augmented Generation (RAG) on top of FastAPI backends
-* ⚙️ **Engineering Approach:** Modular Python packaging, SQL data modeling, automated `pytest` suites, type checking (`mypy`), linting (`flake8`), and Docker CI/CD
+* 🎯 **Open To:** GenAI Developer, LLM / MCP Application Engineer, Python Backend Engineer, and Data Engineer roles
+* 🤖 **GenAI & LLM Tooling:** `LangChain`, `FastMCP (MCP)`, structured **XML + Markdown Prompt Engineering**, `OpenRouter API`, and local `Ollama` models
+* 📚 **Currently Learning:** **LangGraph** (stateful agent workflows) and **Advanced RAG** (hybrid retrieval, reranking, and evaluation)
+* ⚙️ **Engineering Principle:** Every production claim is backed by runnable repositories, static type checks (`mypy`, `flake8`, `Ruff`), and automated `pytest` suites
 
 ---
 
@@ -35,24 +36,29 @@ Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`) building end-to-end da
 
 | Domain | Technologies |
 | :--- | :--- |
-| **GenAI (Learning)** | LangChain, LangGraph, RAG (Retrieval-Augmented Generation), Prompt Engineering |
-| **APIs & Backend** | FastAPI, Django 5.2, Pydantic v2, Uvicorn, ASGI Middleware, REST APIs |
-| **Data & Analytics** | Python (Pandas, NumPy, PyArrow, Scikit-learn), SQL (MySQL, DuckDB, PostgreSQL), Star Schema Modeling, ETL, Power BI (DAX, Power Query) |
-| **Quality & DevOps** | pytest, mypy, flake8, Docker, GitHub Actions CI/CD, Git, uv, Render |
+| **GenAI & LLM Engineering** | LangChain, FastMCP (MCP), Model Context Protocol, OpenRouter API, Ollama, Open-Source LLMs, Prompt Engineering (XML + Markdown) |
+| **Currently Learning** | LangGraph (Stateful Agent Workflows), Advanced RAG (Hybrid Retrieval, Reranking, Evaluation) |
+| **Python Backend & APIs** | Python, FastAPI, Django 5.2, Pydantic v2, Uvicorn, ASGI Middleware, REST APIs |
+| **Data & Analytics** | DuckDB, Apache Parquet, PostgreSQL 18, MySQL 8.0, PyArrow, Pandas, NumPy, Scikit-learn, Star Schema Modeling, ETL, Power BI (DAX, Power Query) |
+| **Quality & DevOps** | pytest, mypy, flake8, Ruff, Docker, GitHub Actions CI/CD, Git, uv, Render |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 1. 🏏 CricPulse — IPL Analytics Engine & Developer Portal
-🔗 **Repos:** [CricPulse-Engine](https://github.com/ShaikhHamza104/CricPulse-Engine) · [CricPulse-Portal](https://github.com/ShaikhHamza104/CricPulse-Portal) | 🌐 **Live:** [Portal](https://cricpulse-portal.onrender.com) · [Swagger API Docs](https://cricpulse-engine.onrender.com/docs)
+#### 1. 🏏 CricPulse — Analytics API, FastMCP Server & Developer Control Plane
+🔗 **Repos:** [CricPulse-Engine](https://github.com/ShaikhHamza104/CricPulse-Engine) · [CricPulse-Portal](https://github.com/ShaikhHamza104/CricPulse-Portal) | 🌐 **Live:** [Portal](https://cricpulse-portal.onrender.com) · [Swagger API Docs](https://cricpulse-engine.onrender.com/docs) · [MCP Endpoint](https://cricpulse-engine.onrender.com/mcp)
 
 ```text
-Cricsheet JSON (1,243 Matches) ➔ DuckDB/Parquet ETL ➔ FastAPI Engine ◀── X-Internal-Secret ──▶ Django 5.2 + PostgreSQL 18 Portal
+AI Clients (Claude · Cursor · Antigravity)
+   ↓ FastMCP 4.2.9 (Streamable HTTP /mcp · 10 Live Tools · ipl-mcp-client Stdio Proxy)
+FastAPI + DuckDB + Parquet OLAP Engine (1,243 IPL Matches · 295,732 Deliveries · <30ms)
+   ◀── Constant-Time HMAC (X-Internal-Secret) ──▶
+Django 5.2 + PostgreSQL 18 Control Plane (SHA-256 cric_live_ Keys · SSRF Allowlist · Live Showcase)
 ```
 
-* **Data Plane (`CricPulse-Engine`):** Built from scratch using **FastAPI + DuckDB + Parquet** over **1,243 IPL matches (295,732 deliveries)** with `<30ms` aggregations, OWASP headers, sliding-window rate limiting, **110 passing `pytest` tests**, **0 Flake8**, and **0 Mypy errors**.
-* **Control Plane (`CricPulse-Portal`):** **Django 5.2 + PostgreSQL 18** developer portal with cryptographic SHA-256 API keys (`cric_live_...`), SSRF-hardened API workbench, and **61 passing `pytest` tests** (**171 total tests** across both services).
+* **Data Plane & MCP Server (`CricPulse-Engine`):** Engineered a **FastAPI + DuckDB + Apache Parquet** OLAP backend over **1,243 IPL matches & 295,732 deliveries (2008–2026)** with `<30ms` aggregations, upgraded with **FastMCP 4.2.9** (Streamable HTTP `/mcp` exposing **10 live analytics tools** and `ipl://teams/aliases` for Claude, Cursor & Antigravity) plus a zero-clone remote client & Stdio proxy (`ipl-mcp-client`). Verified with **132 passing `pytest` tests**, **0 Mypy errors** (50 files), **0 Flake8 issues**, and Ruff formatting.
+* **Control Plane (`CricPulse-Portal`):** Architected and security-audited a **Django 5.2 + PostgreSQL 18** developer portal using structured **XML + Markdown Prompt Engineering**, SHA-256 `cric_live_` API keys, SSRF proxy allowlists (`/analytics/proxy/`), constant-time HMAC internal auth, and a live Rivalry Showcase — verified with **61 automated `pytest` tests** (**193 total tests** across both repos).
 
 #### 2. 📊 [Brazilian E-Commerce Analytics (Olist)](https://github.com/ShaikhHamza104/brazilian-ecommerce-analytics)
 🔗 **Code & Docs:** [GitHub](https://github.com/ShaikhHamza104/brazilian-ecommerce-analytics) | 📊 **Full 4-Page `.pbix` Dashboard:** [Google Drive](https://drive.google.com/drive/folders/1iOYZ7cEFiwEuk6G9I05ev7sRdD0DBiFi?usp=sharing)
@@ -66,19 +72,19 @@ Cricsheet JSON (1,243 Matches) ➔ DuckDB/Parquet ETL ➔ FastAPI Engine ◀─�
 * Backed by an installable Python package, **12 unit tests + 13 DB smoke tests (`25` total)**, `flake8`, and GitHub Actions CI.
 
 #### 3. 🌾 [Agribusiness ML Pipeline](https://github.com/ShaikhHamza104/agribusiness-ml-internship)
-* Four-week end-to-end ML pipeline analyzing global crop-yield drivers across FAO & World Bank data with modular preprocessing, visualization, automated `.docx` reporting, `pytest`, `mypy`, and `flake8`.
+* End-to-end 4-week crop yield ML pipeline analyzing global crop-yield drivers across FAO & World Bank datasets with modular preprocessing, EDA, automated `.docx` reporting, `uv` dependency locking, `pytest`, `mypy`, and `flake8`.
 
 #### 4. ⚡ [Zippy — Quick-Commerce Grocery Platform](https://github.com/ShaikhHamza104/Zippy)
-* **React 18 + Node.js 24 + Dual-Database (MySQL 8.4 via Prisma + MongoDB 8.0 via Mongoose)** platform featuring atomic stock reservation, **233 automated tests + 8 Playwright E2E tests**, multi-stage Docker, and GitHub Actions CI/CD.
+* **React 18 + Node.js 24 + Dual-Database (MySQL 8.4 via Prisma + MongoDB 8.0 via Mongoose)** platform featuring atomic inventory reservation, **233 automated tests + Playwright E2E coverage**, multi-stage Docker, and GitHub Actions CI/CD.
 
 #### 5. 📱 [SmartPulse — Mobile Phone Data Intelligence](https://github.com/ShaikhHamza104/SmartPulse)
-* Selenium/BeautifulSoup scraping (`500+` smartphone listings), KNN-imputed preprocessing, trained ML price predictor served via Flask & Docker (`104hamza/smartpulse:v1`).
+* Automated Selenium/BeautifulSoup scraping (`500+` smartphone listings), KNN-imputed preprocessing, and trained Scikit-learn price predictor served via Flask & Docker (`104hamza/smartpulse:v1`).
 
 ---
 
 ### 💼 Experience
 
-**Software Engineer Intern** | *Techstalwarts Software Development LLP* | *Jun 2023 – Jul 2023*
+**Software Engineer Intern** | *Techstalwarts Software Development LLP* | *Jun 2023 – Jul 2023* · *Mumbai, India (Remote)*
 
 * Built modular Python data ingestion components to streamline backend data workflows.
 * Assisted in developing and optimizing FastAPI / REST endpoints to improve data retrieval efficiency and schema consistency.
@@ -95,7 +101,7 @@ Cricsheet JSON (1,243 Matches) ➔ DuckDB/Parquet ETL ➔ FastAPI Engine ◀─�
 
 ### 📬 Connect
 
-* **Portfolio:** [shaikhhamza104.github.io](https://shaikhhamza104.github.io)
+* **Portfolio:** [shaikhhamza104.github.io](https://shaikhhamza104.github.io/)
 * **Email:** [kmohdhamza10@gmail.com](mailto:kmohdhamza10@gmail.com)
 * **LinkedIn:** [linkedin.com/in/hamza-shaikh-data](https://www.linkedin.com/in/hamza-shaikh-data/)
 * **GitHub:** [github.com/ShaikhHamza104](https://github.com/ShaikhHamza104)
