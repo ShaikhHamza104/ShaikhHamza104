@@ -23,7 +23,7 @@
 
 ### 👋 About Me
 
-GenAI Developer and Python Backend Engineer focused on building **Agentic AI workflows**, **Model Context Protocol (MCP) servers**, and **production LLM tool-calling backends** using **LangChain**, **LangGraph**, **FastMCP**, and **FastAPI**, backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**. Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`).
+I built my foundation in Python, SQL, data analytics, and data engineering first—completing a Computer Science Diploma (2021–2024) and a dedicated upskilling year (Jul 2024–Jun 2025)—before pivoting into GenAI development in mid-2026 on a mentor's recommendation while pursuing my lateral-entry B.Sc. IT at VSIT, Mumbai (`2025–2027`, `SGPA: 8.6`). Today, I focus on building **Agentic AI workflows**, **Model Context Protocol (MCP) servers**, and **production LLM tool-calling backends** using **LangChain**, **LangGraph**, **FastMCP**, and **FastAPI**, backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**.
 
 * 🎯 **Open To:** GenAI Developer, AI Engineer, LLM / MCP Application Engineer, and Python Backend roles
 * 🤖 **GenAI & Agentic AI:** `LangChain`, `LangGraph` (stateful agent workflows), `FastMCP (MCP)`, `LLM Tool Calling`, structured **XML + Markdown Prompt Engineering** (CampusX), `OpenRouter API`, and local `Ollama`
@@ -92,9 +92,14 @@ Django 5.2 + PostgreSQL 18 Control Plane (SHA-256 cric_live_ Keys · SSRF Allowl
 
 ---
 
-### 🎓 Education
+### 🎓 Education & Upskilling
 
-* **B.Sc. in Information Technology** — *Vidyalankar School of Information Technology (VSIT), Mumbai* (`Jun 2026 – Apr 2027` · `SGPA: 8.6`)
+* **B.Sc. in Information Technology** — *Vidyalankar School of Information Technology (VSIT), Mumbai* (`2025 – 2027` · `SGPA: 8.6`)
+  * Entered via 2-year lateral entry after Diploma; pivoted focus into GenAI development in mid-2026 on mentor guidance.
+* **Independent Python & Data Science Upskilling** — *Self-directed* (`Jul 2024 – Jun 2025`)
+  * Completed *100 Days of Code (The Complete Python Pro Bootcamp)*
+  * *CampusX Data Science program:* NumPy, Pandas, Matplotlib, Plotly, Seaborn, Advanced MySQL, Tableau, Power BI, ETL
+  * Explored data analytics and data engineering before specializing into GenAI
 * **Diploma in Computer Science** — *Anjuman-I-Islam's Abdul Razzak Kalsekar Polytechnic (AIARKP), Panvel* (`Jul 2021 – Jul 2024` · `First Class`)
 
 ---
