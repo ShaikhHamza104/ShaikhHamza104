@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hamza Shaikh</h1>
-  <p><strong>GenAI Developer & Python Data Engineer | FastMCP (MCP) · LangChain · OpenRouter · Ollama · FastAPI · DuckDB</strong></p>
-  <p>📍 Mumbai, Maharashtra, India · Learning <strong>LangGraph</strong> & <strong>Advanced RAG</strong></p>
+  <p><strong>GenAI Developer & AI Engineer | LangChain · LangGraph · FastMCP (MCP) · Agentic AI & RAG</strong></p>
+  <p>📍 Mumbai, Maharashtra, India · Python · FastAPI · OpenRouter · Ollama · Advancing in <strong>Advanced RAG</strong> (CampusX)</p>
 
   <p>
     <a href="https://shaikhhamza104.github.io/">
@@ -23,11 +23,11 @@
 
 ### 👋 About Me
 
-GenAI Developer & Python Data Engineer focused on building **production LLM tool-calling backends**, **Model Context Protocol (MCP)** integrations, and **LangChain** workflows using open-source LLMs (**OpenRouter API**, **Ollama**, **LangChain Open-Source LLMs**), backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**. Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`).
+GenAI Developer and Python Backend Engineer focused on building **Agentic AI workflows**, **Model Context Protocol (MCP) servers**, and **production LLM tool-calling backends** using **LangChain**, **LangGraph**, **FastMCP**, and **FastAPI**, backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**. Final-year B.Sc. IT student at VSIT, Mumbai (`SGPA: 8.6`).
 
-* 🎯 **Open To:** GenAI Developer, LLM / MCP Application Engineer, Python Backend Engineer, and Data Engineer roles
-* 🤖 **GenAI & LLM Tooling:** `LangChain`, `FastMCP (MCP)`, structured **XML + Markdown Prompt Engineering**, `OpenRouter API`, and local `Ollama` models
-* 📚 **Currently Learning:** **LangGraph** (stateful agent workflows) and **Advanced RAG** (hybrid retrieval, reranking, and evaluation)
+* 🎯 **Open To:** GenAI Developer, AI Engineer, LLM / MCP Application Engineer, and Python Backend roles
+* 🤖 **GenAI & Agentic AI:** `LangChain`, `LangGraph` (stateful agent workflows), `FastMCP (MCP)`, `LLM Tool Calling`, structured **XML + Markdown Prompt Engineering** (CampusX), `OpenRouter API`, and local `Ollama`
+* 📚 **Advancing Now (CampusX):** **Advanced RAG** (hybrid retrieval, semantic chunking, vector databases, reranking, and RAG evaluation)
 * ⚙️ **Engineering Principle:** Every production claim is backed by runnable repositories, static type checks (`mypy`, `flake8`, `Ruff`), and automated `pytest` suites
 
 ---
@@ -36,8 +36,8 @@ GenAI Developer & Python Data Engineer focused on building **production LLM tool
 
 | Domain | Technologies |
 | :--- | :--- |
-| **GenAI & LLM Engineering** | LangChain, FastMCP (MCP), Model Context Protocol, OpenRouter API, Ollama, Open-Source LLMs, Prompt Engineering (XML + Markdown) |
-| **Currently Learning** | LangGraph (Stateful Agent Workflows), Advanced RAG (Hybrid Retrieval, Reranking, Evaluation) |
+| **GenAI & Agentic AI** | LangChain, LangGraph, FastMCP, Model Context Protocol (MCP), Agentic AI, LLM Tool Calling, Prompt Engineering (XML + Markdown), OpenRouter API, Ollama, Open-Source LLMs, Structured Outputs |
+| **Advancing Now (CampusX)** | Advanced RAG, Hybrid Retrieval, Reranking, Vector Databases, Embeddings, RAG Evaluation |
 | **Python Backend & APIs** | Python, FastAPI, Django 5.2, Pydantic v2, Uvicorn, ASGI Middleware, REST APIs |
 | **Data & Analytics** | DuckDB, Apache Parquet, PostgreSQL 18, MySQL 8.0, PyArrow, Pandas, NumPy, Scikit-learn, Star Schema Modeling, ETL, Power BI (DAX, Power Query) |
 | **Quality & DevOps** | pytest, mypy, flake8, Ruff, Docker, GitHub Actions CI/CD, Git, uv, Render |
@@ -50,14 +50,14 @@ GenAI Developer & Python Data Engineer focused on building **production LLM tool
 🔗 **Repos:** [CricPulse-Engine](https://github.com/ShaikhHamza104/CricPulse-Engine) · [CricPulse-Portal](https://github.com/ShaikhHamza104/CricPulse-Portal) | 🌐 **Live:** [Portal](https://cricpulse-portal.onrender.com) · [Swagger API Docs](https://cricpulse-engine.onrender.com/docs) · [MCP Endpoint](https://cricpulse-engine.onrender.com/mcp)
 
 ```text
-AI Clients (Claude · Cursor · Antigravity)
+AI Clients (Claude · Cursor · Antigravity — 7–10 Active Claude Users)
    ↓ FastMCP 4.2.9 (Streamable HTTP /mcp · 10 Live Tools · ipl-mcp-client Stdio Proxy)
 FastAPI + DuckDB + Parquet OLAP Engine (1,243 IPL Matches · 295,732 Deliveries · <30ms)
    ◀── Constant-Time HMAC (X-Internal-Secret) ──▶
 Django 5.2 + PostgreSQL 18 Control Plane (SHA-256 cric_live_ Keys · SSRF Allowlist · Live Showcase)
 ```
 
-* **Data Plane & MCP Server (`CricPulse-Engine`):** Engineered a **FastAPI + DuckDB + Apache Parquet** OLAP backend over **1,243 IPL matches & 295,732 deliveries (2008–2026)** with `<30ms` aggregations, upgraded with **FastMCP 4.2.9** (Streamable HTTP `/mcp` exposing **10 live analytics tools** and `ipl://teams/aliases` for Claude, Cursor & Antigravity) plus a zero-clone remote client & Stdio proxy (`ipl-mcp-client`). Verified with **132 passing `pytest` tests**, **0 Mypy errors** (50 files), **0 Flake8 issues**, and Ruff formatting.
+* **Data Plane & MCP Server (`CricPulse-Engine`):** Engineered a **FastAPI + DuckDB + Apache Parquet** OLAP backend over **1,243 IPL matches & 295,732 deliveries (2008–2026)** with `<30ms` aggregations, and converted the API into a live **FastMCP 4.2.9** server (Streamable HTTP `/mcp` exposing **10 live LLM tools** and `ipl://teams/aliases`) plus a zero-clone remote client & Stdio proxy (`ipl-mcp-client`). **Actively used by 7–10 users inside Claude** to query live IPL statistics in natural language. Verified with **132 passing `pytest` tests**, **0 Mypy errors** (50 files), **0 Flake8 issues**, and Ruff formatting.
 * **Control Plane (`CricPulse-Portal`):** Architected and security-audited a **Django 5.2 + PostgreSQL 18** developer portal using structured **XML + Markdown Prompt Engineering**, SHA-256 `cric_live_` API keys, SSRF proxy allowlists (`/analytics/proxy/`), constant-time HMAC internal auth, and a live Rivalry Showcase — verified with **61 automated `pytest` tests** (**193 total tests** across both repos).
 
 #### 2. 📊 [Brazilian E-Commerce Analytics (Olist)](https://github.com/ShaikhHamza104/brazilian-ecommerce-analytics)
