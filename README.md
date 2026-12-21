@@ -27,7 +27,8 @@ I built my foundation in Python, SQL, data analytics, and data engineering first
 
 * 🎯 **Open To:** GenAI Developer, AI Engineer, LLM / MCP Application Engineer, and Python Backend roles
 * 🤖 **GenAI & Agentic AI:** `LangChain`, `LangGraph` (stateful agent workflows), `FastMCP (MCP)`, `LLM Tool Calling`, structured **XML + Markdown Prompt Engineering** (CampusX), `OpenRouter API`, and local `Ollama`
-* 📚 **Advancing Now (CampusX):** **Advanced RAG** (hybrid retrieval, semantic chunking, vector databases, reranking, and RAG evaluation)
+* 🔎 **RAG & Retrieval (CampusX Modules 1–6):** Document Loaders & Chunking (`Recursive`, `Semantic`, `Markdown`, `Code`, metadata filtering), Embeddings & Distance Metrics, Vector Stores (`IVF`, `HNSW`), **Hybrid Search (Dense + BM25)**, `MMR`, `Ensemble`, `Multi-Query`, `Self-Query`, `Parent Document`, and `Contextual Compression` Retrievers
+* 📚 **Advancing Now (CampusX Modules 7–10):** **Advanced RAG Patterns** (`RAG Fusion/RRF`, `HyDE`, `CRAG`, `Self-RAG`, `Graph & Multimodal RAG`), **Agentic RAG** with LangGraph, **RAGAS Evaluation**, Reranking, and `LangSmith` Production Capstone Deployment
 * ⚙️ **Engineering Principle:** Every production claim is backed by runnable repositories, static type checks (`mypy`, `flake8`, `Ruff`), and automated `pytest` suites
 
 ---
@@ -37,7 +38,8 @@ I built my foundation in Python, SQL, data analytics, and data engineering first
 | Domain | Technologies |
 | :--- | :--- |
 | **GenAI & Agentic AI** | LangChain, LangGraph, FastMCP, Model Context Protocol (MCP), Agentic AI, LLM Tool Calling, Prompt Engineering (XML + Markdown), OpenRouter API, Ollama, Open-Source LLMs, Structured Outputs |
-| **Advancing Now (CampusX)** | Advanced RAG, Hybrid Retrieval, Reranking, Vector Databases, Embeddings, RAG Evaluation |
+| **RAG & Retrieval (Modules 1–6)** | Document Loaders, Recursive/Semantic/Markdown/Code Chunking, Metadata Filtering, Embeddings, Vector Stores (IVF, HNSW), Hybrid Search (Dense + BM25), MMR, Ensemble, Multi-Query, Self-Query, Parent Document & Contextual Compression Retrievers |
+| **Advancing Now (Modules 7–10)** | RAG Fusion & RRF, HyDE, CRAG, Self-RAG, Graph & Multimodal RAG, Agentic RAG (LangGraph), RAGAS Evaluation, Reranking, LangSmith, Production Deployment |
 | **Python Backend & APIs** | Python, FastAPI, Django 5.2, Pydantic v2, Uvicorn, ASGI Middleware, REST APIs |
 | **Data & Analytics** | DuckDB, Apache Parquet, PostgreSQL 18, MySQL 8.0, PyArrow, Pandas, NumPy, Scikit-learn, Star Schema Modeling, ETL, Power BI (DAX, Power Query) |
 | **Quality & DevOps** | pytest, mypy, flake8, Ruff, Docker, GitHub Actions CI/CD, Git, uv, Render |
