@@ -23,7 +23,7 @@
 
 ### 👋 About Me
 
-I built my foundation in Python, SQL, data analytics, and data engineering first—completing a Computer Science Diploma (2021–2024) and a dedicated upskilling year (Jul 2024–Jun 2025)—before transitioning into GenAI development in mid-2026 while pursuing my lateral-entry B.Sc. IT at VSIT, Mumbai (`2025–2027`, `SGPA: 8.6`). Today, I focus on building **Agentic AI workflows**, **Model Context Protocol (MCP) servers**, and **production LLM tool-calling backends** using **LangChain**, **LangGraph**, **FastMCP**, and **FastAPI**, backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**.
+I built my foundation in Python, SQL, data analytics, and data engineering first—completing a Computer Science Diploma (2021–2024) and a dedicated upskilling year (Jul 2024–Jun 2025)—before transitioning into GenAI development in mid-2026 while pursuing my lateral-entry B.Sc. IT at VSIT, Mumbai (`2025–2027`, `CGPA: 8.6`). Today, I focus on building **Agentic AI workflows**, **Model Context Protocol (MCP) servers**, and **production LLM tool-calling backends** using **LangChain**, **LangGraph**, **FastMCP**, and **FastAPI**, backed by strong relational and columnar data foundations in **DuckDB**, **PostgreSQL**, and **MySQL**.
 
 * 🎯 **Open To:** GenAI Developer, AI Engineer, LLM / MCP Application Engineer, and Python Backend roles
 * 🤖 **GenAI &amp; Agentic AI:** `LangChain`, `LangGraph` (State, Nodes, Edges, Checkpointing, ReAct, Plan-and-Execute, Reflection), `FastMCP (MCP)`, `LLM Tool Calling`, structured **XML + Markdown Prompt Engineering**, `OpenRouter API`, and local `Ollama`
@@ -52,14 +52,14 @@ I built my foundation in Python, SQL, data analytics, and data engineering first
 🔗 **Repos:** [CricPulse-Engine](https://github.com/ShaikhHamza104/CricPulse-Engine) · [CricPulse-Portal](https://github.com/ShaikhHamza104/CricPulse-Portal) | 🌐 **Live:** [Portal](https://cricpulse-portal.onrender.com) · [Swagger API Docs](https://cricpulse-engine.onrender.com/docs) · [MCP Endpoint](https://cricpulse-engine.onrender.com/mcp)
 
 ```text
-AI Clients (Claude · Cursor · Antigravity — 7–10 Active Claude Users)
+AI Clients (Claude · Antigravity · Cursor)
    ↓ FastMCP 4.2.9 (Streamable HTTP /mcp · 10 Live Tools · ipl-mcp-client Stdio Proxy)
 FastAPI + DuckDB + Parquet OLAP Engine (1,243 IPL Matches · 295,732 Deliveries · <30ms)
    ◀── Constant-Time HMAC (X-Internal-Secret) ──▶
 Django 5.2 + PostgreSQL 18 Control Plane (SHA-256 cric_live_ Keys · SSRF Allowlist · Live Showcase)
 ```
 
-* **Data Plane &amp; MCP Server (`CricPulse-Engine`):** Engineered a **FastAPI + DuckDB + Apache Parquet** OLAP backend over **1,243 IPL matches &amp; 295,732 deliveries (2008–2026)** with `<30ms` aggregations, and converted the API into a live **FastMCP 4.2.9** server (Streamable HTTP `/mcp` exposing **10 live LLM tools** and `ipl://teams/aliases`) plus a zero-clone remote client &amp; Stdio proxy (`ipl-mcp-client`). **Actively used by 7–10 users inside Claude** to query live IPL statistics in natural language. Verified with **132 passing `pytest` tests**, **0 Mypy errors** (50 files), **0 Flake8 issues**, and Ruff formatting.
+* **Data Plane &amp; MCP Server (`CricPulse-Engine`):** Engineered a **FastAPI + DuckDB + Apache Parquet** OLAP backend over **1,243 IPL matches &amp; 295,732 deliveries (2008–2026)** with `<30ms` aggregations, and converted the API into a live **FastMCP 4.2.9** server (Streamable HTTP `/mcp` exposing **10 live LLM tools** and `ipl://teams/aliases`) plus a zero-clone remote client &amp; Stdio proxy (`ipl-mcp-client`). Built for natural-language IPL queries inside Claude and Antigravity. Verified with **132 passing `pytest` tests**, **0 Mypy errors** (50 files), **0 Flake8 issues**, and Ruff formatting.
 * **Control Plane (`CricPulse-Portal`):** Architected and security-audited a **Django 5.2 + PostgreSQL 18** developer portal using structured **XML + Markdown Prompt Engineering**, SHA-256 `cric_live_` API keys, SSRF proxy allowlists (`/analytics/proxy/`), constant-time HMAC internal auth, and a live Rivalry Showcase — verified with **61 automated `pytest` tests** (**193 total tests** across both repos).
 
 #### 2. 📊 [Brazilian E-Commerce Analytics (Olist)](https://github.com/ShaikhHamza104/brazilian-ecommerce-analytics)
@@ -93,7 +93,7 @@ Django 5.2 + PostgreSQL 18 Control Plane (SHA-256 cric_live_ Keys · SSRF Allowl
 
 ### 🎓 Education &amp; Upskilling
 
-* **B.Sc. in Information Technology** — *Vidyalankar School of Information Technology (VSIT), Mumbai* (`2025 – 2027` · `SGPA: 8.6`)
+* **B.Sc. in Information Technology** — *Vidyalankar School of Information Technology (VSIT), Mumbai* (`2025 – 2027` · `CGPA: 8.6`)
   * Entered via 2-year lateral entry after Diploma; transitioned focus into GenAI development in mid-2026.
 * **Independent Python &amp; Data Science Upskilling** — *Self-directed* (`Jul 2024 – Jun 2025`)
   * Completed *100 Days of Code (The Complete Python Pro Bootcamp)*
