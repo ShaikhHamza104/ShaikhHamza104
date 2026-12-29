@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hamza Shaikh</h1>
   <p><strong>GenAI Developer &amp; AI Engineer | LangChain · LangGraph · FastMCP (MCP) · Agentic AI &amp; RAG</strong></p>
-  <p>📍 Mumbai, Maharashtra, India · Python · FastAPI · OpenRouter · Ollama · Advancing in <strong>RAGAS Evaluation &amp; Production RAG</strong></p>
+  <p>📍 Mumbai, Maharashtra, India · Python · FastAPI · OpenRouter · Ollama · Certified in <strong>Advanced RAG &amp; FastAPI (CampusX)</strong> · Building <strong>Production RAG Capstone</strong></p>
 
   <p>
     <a href="https://shaikhhamza104.github.io/">
@@ -27,8 +27,9 @@ I built my foundation in Python, SQL, data analytics, and data engineering first
 
 * 🎯 **Open To:** GenAI Developer, AI Engineer, LLM / MCP Application Engineer, and Python Backend roles
 * 🤖 **GenAI &amp; Agentic AI:** `LangChain`, `LangGraph` (State, Nodes, Edges, Checkpointing, ReAct, Plan-and-Execute, Reflection), `FastMCP (MCP)`, `LLM Tool Calling`, structured **XML + Markdown Prompt Engineering**, `OpenRouter API`, and local `Ollama`
-* 🔎 **RAG &amp; Retrieval Architecture:** Document Loaders &amp; Chunking (`Recursive`, `Semantic`, `Markdown`, `Code`, metadata filtering), Embeddings &amp; Distance Metrics, Vector Stores (`IVF`, `HNSW`), **Hybrid Search (Dense + BM25)**, `MMR`, `Ensemble`, `Multi-Query`, `Self-Query`, `Parent Document`, `Contextual Compression`, and Advanced RAG Patterns (`RAG Fusion/RRF`, `HyDE`, `CRAG`, `Self-RAG`, `Graph &amp; Multimodal RAG`)
-* 📚 **Advancing Now:** **RAGAS Evaluation** (`evaluate()` &amp; per-metric scoring), Reranking, `LangSmith` Monitoring &amp; Debugging, Caching/Cost Optimization, and Production RAG Capstone Deployment
+* 🔎 **RAG &amp; Retrieval Architecture:** Document Loaders &amp; Chunking (`Recursive`, `Semantic`, `Markdown`, `Code`, metadata filtering), Embeddings &amp; Distance Metrics, Vector Stores (`IVF`, `HNSW`), **Hybrid Search (Dense + BM25)**, `MMR`, `Ensemble`, `Multi-Query`, `Self-Query`, `Parent Document`, `Contextual Compression`, Advanced RAG Patterns (`RAG Fusion/RRF`, `HyDE`, `CRAG`, `Self-RAG`, `Graph &amp; Multimodal RAG`), **RAGAS Evaluation** (`evaluate()` &amp; per-metric scoring), Reranking, `LangSmith` Monitoring &amp; Debugging, and Caching &amp; Cost Optimization
+* 📜 **Certifications:** **Advanced RAG** (CampusX, Dec 2026) &amp; **FastAPI for Machine Learning** (CampusX, Dec 2026)
+* 📚 **Building Next:** Production RAG Capstone
 * ⚙️ **Engineering Principle:** Every production claim is backed by runnable repositories, static type checks (`mypy`, `flake8`, `Ruff`), and automated `pytest` suites
 
 ---
@@ -38,8 +39,8 @@ I built my foundation in Python, SQL, data analytics, and data engineering first
 | Domain | Technologies |
 | :--- | :--- |
 | **GenAI &amp; Agentic AI** | LangChain, LangGraph (State, Checkpointing, ReAct, Plan-and-Execute, Reflection), FastMCP, Model Context Protocol (MCP), Agentic RAG, LLM Tool Calling, Prompt Engineering (XML + Markdown), OpenRouter API, Ollama, Structured Outputs |
-| **RAG &amp; Retrieval Architecture** | Document Loaders, Recursive/Semantic/Markdown/Code Chunking, Metadata Filtering, Embeddings, Vector Stores (IVF, HNSW), Hybrid Search (Dense + BM25), MMR, Ensemble, Multi-Query, Self-Query, Parent Document &amp; Contextual Compression, RAG Fusion (RRF), HyDE, CRAG, Self-RAG, Graph &amp; Multimodal RAG |
-| **Advancing Now** | RAGAS Evaluation (`evaluate()` &amp; per-metric scoring), Reranking, LangSmith Monitoring &amp; Debugging, Caching &amp; Cost Optimization, Production Capstone Deployment |
+| **RAG &amp; Retrieval Architecture** | Document Loaders, Recursive/Semantic/Markdown/Code Chunking, Metadata Filtering, Embeddings, Vector Stores (IVF, HNSW), Hybrid Search (Dense + BM25), MMR, Ensemble, Multi-Query, Self-Query, Parent Document &amp; Contextual Compression, RAG Fusion (RRF), HyDE, CRAG, Self-RAG, Graph &amp; Multimodal RAG, RAGAS Evaluation (`evaluate()` &amp; per-metric scoring), Reranking, LangSmith Monitoring &amp; Debugging, Caching &amp; Cost Optimization |
+| **Advancing Now** | Production RAG Capstone |
 | **Python Backend &amp; APIs** | Python, FastAPI, Django 5.2, Pydantic v2, Uvicorn, ASGI Middleware, REST APIs |
 | **Data &amp; Analytics** | DuckDB, Apache Parquet, PostgreSQL 18, MySQL 8.0, PyArrow, Pandas, NumPy, Scikit-learn, Star Schema Modeling, ETL, Power BI (DAX, Power Query) |
 | **Quality &amp; DevOps** | pytest, mypy, flake8, Ruff, Docker, Playwright, GitHub Actions CI/CD, Git, uv, Render |
@@ -95,6 +96,8 @@ Django 5.2 + PostgreSQL 18 Control Plane (SHA-256 cric_live_ Keys · SSRF Allowl
 
 * **B.Sc. in Information Technology** — *Vidyalankar School of Information Technology (VSIT), Mumbai* (`2025 – 2027` · `CGPA: 8.6`)
   * Entered via 2-year lateral entry after Diploma; transitioned focus into GenAI development in mid-2026.
+* **Advanced RAG — Certificate of Completion** — *CampusX* (`Dec 2026`)
+* **FastAPI for Machine Learning — Certificate of Completion** — *CampusX* (`Dec 2026`)
 * **Independent Python &amp; Data Science Upskilling** — *Self-directed* (`Jul 2024 – Jun 2025`)
   * Completed *100 Days of Code (The Complete Python Pro Bootcamp)*
   * *CampusX Data Science program:* NumPy, Pandas, Matplotlib, Plotly, Seaborn, Advanced MySQL, Tableau, Power BI, ETL
